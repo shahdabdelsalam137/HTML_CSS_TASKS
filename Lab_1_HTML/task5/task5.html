@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        padding-top: 40px;
+        background: #232d3d;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    table {
+        border-collapse: separate;
+        border-spacing: 8px;
+        width: 820px;
+        color: #eef3f7;
+        background: #232d3d;
+    }
+
+    th, td {
+        background: #2c3849;
+        text-align: center;
+        padding: 10px 8px;
+        border: none;
+    }
+
+    th {
+        height: 120px;
+        font-weight: normal;
+        vertical-align: middle;
+    }
+
+    .choose-plan {
+        color: #09aeea;
+        font-size: 20px;
+        font-weight: normal;
+    }
+
+    .heading-start {
+        background: #09aeea;
+        color: #fff;
+        padding: 10px 5px;
+        margin: 0 -8px 8px;
+        text-transform: lowercase;
+    }
+
+    .heading-end {
+        color: #fff;
+    }
+
+    .heading-end p {
+        margin: 2px 0;
+    }
+
+    .heading-end .price {
+        color: #fff;
+        font-size: 30px;
+        line-height: 1;
+    }
+
+    .heading-end .price span {
+        color: #09aeea;
+    }
+
+    .heading-end .month {
+        color: #d6dde5;
+        font-size: 11px;
+    }
+
+    td {
+        font-size: 12px;
+    }
+
+    td:first-child,
+    th:first-child {
+        text-align: left;
+        padding-left: 12px;
+    }
+
+    .mark {
+        color: #09aeea;
+        font-size: 22px;
+        line-height: 1;
+        font-weight: bold;
+    }
+
+    .no-mark {
+        color: #fff;
+        font-size: 24px;
+        line-height: 1;
+        font-weight: bold;
+    }
+
+    .price-footer {
+        height: 76px;
+        color: #fff;
+        font-size: 15px;
+    }
+
+    .price-footer span {
+        display: block;
+        color: #09aeea;
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 2px;
+    }
+
+    .signup {
+        background: #09aeea;
+        color: #fff;
+        border: 0;
+        padding: 7px 18px;
+        font-size: 12px;
+    }
+</style>
+<body>
+    <table>
+        <tr>
+            <th class="choose-plan">chose<br>your plan</th>
+            <th>
+                <p class="heading-start">starter</p>
+                <div class="heading-end">
+                    <p class="price"><span>$</span>10</p>
+                    <p class="month">per month</p>
+                </div>
+            </th>
+            <th>
+                <p class="heading-start">corporate</p>
+                <div class="heading-end">
+                    <p class="price"><span>$</span>20</p>
+                    <p class="month">per month</p>
+                </div>
+            </th>
+            <th>
+                <p class="heading-start">business</p>
+                <div class="heading-end">
+                    <p class="price"><span>$</span>30</p>
+                    <p class="month">per month</p>
+                </div>
+            </th>
+            <th>
+                <p class="heading-start">professional</p>
+                <div class="heading-end">
+                    <p class="price"><span>$</span>40</p>
+                    <p class="month">per month</p>
+                </div>
+            </th>
+        </tr>
+        <tr>
+            <td>Amount of space</td>
+            <td>10GB Disk space</td>
+            <td>20GB Disk space</td>
+            <td>30GB Disk space</td>
+            <td>40GB Disk space</td>
+        </tr>
+        <tr>
+            <td>Bandwith per month</td>
+            <td>100GB Bandwith</td>
+            <td>200GB Bandwith</td>
+            <td>300GB Bandwith</td>
+            <td>400GB Bandwith</td>
+        </tr>
+        <tr>
+            <td>MySql  Databases</td>
+            <td>1 Databases</td>
+            <td>2 Databases</td>
+            <td>3 Databases</td>
+            <td>4 Databases</td>
+        </tr>
+        <tr>
+            <td>E-mail accounts</td>
+            <td>1 Accounts</td>
+            <td>2 Accounts</td>
+            <td>3 Accounts</td>
+            <td>4 Accounts</td>
+        </tr>
+        <tr>
+            <td>24h support</td>
+            <td><span class="mark">✓</span></td>
+            <td><span class="mark">✓</span></td>
+            <td><span class="mark">✓</span></td>
+            <td><span class="mark">✓</span></td>
+        </tr>
+        <tr>
+            <td>E-mail support</td>
+            <td><span class="no-mark">×</span></td>
+            <td><span class="no-mark">×</span></td>
+            <td><span class="no-mark">×</span></td>
+            <td><span class="no-mark">×</span></td>
+        </tr>
+
+    </table>
+</body>
+</html>
