@@ -1,0 +1,90 @@
+
+body{
+    position:relative;
+    background: #f3f5fb;
+}
+.container{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+      border: 2px solid #d8c5ef;
+  border-radius: 20px;
+  width:50%;
+  padding:24px;
+  background: #ffffff;
+  box-shadow: 0 16px 38px rgba(67, 45, 99, 0.18);
+   justify-content:center;
+  align-items:center;
+  position:absolute;
+  top:200px;
+  left:250px;
+  /* margin-bottom:10px */
+
+}
+.game-section{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.heading{
+  text-align:center;
+   display:flex;
+    flex-direction:column;
+    
+}
+.score{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+   
+
+}
+.moves ,.time,.matched-pairs{
+    border: 2px solid #d8c5ef;
+  border-radius: 20px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  width:150px;
+  background: #f5effb;
+  box-shadow: 0 6px 15px rgba(67, 45, 99, 0.12);
+}
+.moves p:first-child,
+.time p:first-child,
+.matched-pairs p:first-child{
+  margin:14px 0 2px;
+  color:#756488;
+  font-size:14px;
+  font-weight:600;
+  text-transform:uppercase;
+}
+.moves p:last-child,
+.time p:last-child,
+.matched-pairs p:last-child{
+  margin:2px 0 14px;
+  color:#563680;
+  font-size:28px;
+  font-weight:700;
+}
+
+.game{
+  display:grid;
+   grid-template-columns: repeat(4, 100px);
+   gap:12px;
+   margin:10px 0px;
+   padding:14px;
+   border-radius:18px;
+}
+.game-card{
+  border:2px solid #d8c5ef;
+  border-radius:20px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  width:100px;
+  height:100px;
+  background:#f5effb;
+  font-size:32px;
+  font-weight:700;
+  box-shadow:0 6px 15px rgba(67, 45, 99, 0.12);
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Quiz</title>
+    <link rel="stylesheet" href="Quiz.css">
+</head>
+<body>
+    <main class="quiz-page">
+        <article class="quiz-card">
+            <header class="quiz-header">
+                <div class="quiz-title-row">
+                    <span class="quiz-mark" aria-hidden="true">?</span>
+                    <div>
+                        <h1>Knowledge Challenge</h1>
+                        <p>Web basics</p>
+                    </div>
+                </div>
+                <div class="quiz-summary">
+                    <span>Question 1 of 10</span>
+                    <span>Time&nbsp; 00:29</span>
+                    <span>Score&nbsp; 0</span>
+                </div>
+            </header>
+
+            <section class="quiz-content" aria-labelledby="quiz-question">
+                <div class="progress-label">
+                    <span>Progress</span>
+                    <span>10%</span>
+                </div>
+                <div class="progress-track" aria-hidden="true">
+                    <span></span>
+                </div>
+
+                <h2 id="quiz-question">Which language is used to structure web pages?</h2>
+
+                <div class="answer-list" aria-label="Answer options">
+                    <div class="answer-option">
+                        <span class="answer-letter">A</span>
+                        <span>CSS</span>
+                        <span class="answer-circle" aria-hidden="true"></span>
+                    </div>
+                    <div class="answer-option">
+                        <span class="answer-letter">B</span>
+                        <span>HTML</span>
+                        <span class="answer-circle" aria-hidden="true"></span>
+                    </div>
+                    <div class="answer-option">
+                        <span class="answer-letter">C</span>
+                        <span>JavaScript</span>
+                        <span class="answer-circle" aria-hidden="true"></span>
+                    </div>
+                    <div class="answer-option">
+                        <span class="answer-letter">D</span>
+                        <span>Python</span>
+                        <span class="answer-circle" aria-hidden="true"></span>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="quiz-actions">
+                <button class="next-button" type="button" disabled>Next Question</button>
+                <button class="submit-button" type="button" disabled>Submit Answer</button>
+            </footer>
+        </article>
+    </main>
+</body>
+</html>
